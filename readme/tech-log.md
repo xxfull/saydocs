@@ -23,7 +23,7 @@ metaLinks:
 * Regular Options now support shareable PnL images in light and dark modes. Positions can be filtered by expiry date and show execution and exit times. Positions and orders stay up to date after account or asset switches and network recovery
 * 0DTE Options buyback prices now stay within the tradable range. Opening, early closing, and expiry settlement are temporarily fee-free
 * Unrealized PnL in the asset overview now uses current positions. The desktop contract list shows the latest 10 trades and position quantities. Prediction positions are now included when checking whether a sub-account can be deleted
-* Candlestick charts now remain stable during sideways markets, with smoother price updates. Settled Flash Options history now shows on-chain transaction records. Payout notifications are clearer in light mode
+* Candle Streak charts now remain stable during sideways markets, with smoother price updates. Settled Flash Options history now shows on-chain transaction records. Payout notifications are clearer in light mode
 * Order placement, position closing, and settlement are now faster across Perps, Regular Options, Flash Options, and Prediction Markets. Market prices update sooner, and quote updates no longer wait for position sizes and funding rates
 * Reduced unnecessary requests when navigating Regular Options and Prediction Markets. Automatic refresh now pauses when a page is in the background
 * Improved foldable device layouts. Candle Streak now shows the chart on the left and the order panel on the right on the inner screen, with navigation in the sidebar. After adding the app to the home screen, installation prompts no longer cover sidebar navigation
