@@ -40,7 +40,7 @@ Within any minute, price always makes one high and one low. Peak Performance ask
 
 Options markets have studied this kind of question for a long time. Peak Performance is a path-dependent exotic option and belongs to the same family as the lookback option. A lookback option is built around a period's highest and lowest prices and asks what the highest price was; Peak Performance asks when it occurred. Both look at the same price path, and both are priced with the same probability tools.
 
-<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
 
 <p align="center"><sup>Lookback option vs Peak Performance · the same illustrative path</sup></p>
 
@@ -50,7 +50,7 @@ Pricing takes four steps: **decompose** each card into the options behind it, **
 
 You don't need to know about lookback options or path dependence. You only need a view on how the next minute will trade: in a one-way move, the high and the low usually sit at the start and the end; in a spike-and-fade or a dip-and-recover, the high or the low lands in the middle. **Every view you take is a price on the shape of a price path.**
 
-<figure><img src="../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 <p align="center"><sup>Three typical price paths · illustrative</sup></p>
 
