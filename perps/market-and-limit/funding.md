@@ -6,35 +6,27 @@ metaLinks:
 
 # Funding
 
-**Funding** is the standard mechanism that helps perpetual perps stay closer to the underlying market even though they have no expiry date. At each settlement interval, value transfers between longs and shorts.
-
+Funding helps perpetual contracts stay closer to the underlying market even though they have no expiry date.\
 YesFi currently settles funding on an **hourly** basis unless the live product configuration says otherwise.
 
 ***
 
-### Where the money comes from and where it goes
+### How funding is charged
 
-* Each period, the protocol measures long and short exposure for the market.
-* If one side needs to pay funding, positions on that side pay in proportion to their size.
-* Positions on the other side receive the transfer.
-* Whether you pay or receive depends on the market, the funding rate sign, and your position direction.
+* Funding is charged on one side only. YesFi deducts funding from the paying side and does not pay it to the other side.
+* If the funding rate is greater than 0, only long positions are charged.
+* If the funding rate is less than 0, only short positions are charged.
+* Whether you are charged depends on your position direction and the sign of the current funding rate.
 
 ***
 
 ### Funding calculation
 
 $$
-\text{Hourly funding} \approx |r| \times (\text{position size} \times \text{mark price}) = |r| \times \text{notional value}
+\text{Hourly funding} \approx r\times (\text{position size} \times \text{mark price})
 $$
 
-Where:
-
-* **`r`** is the funding rate for the current period
-* **`r > 0`** usually means longs pay shorts
-* **`r < 0`** usually means shorts pay longs
-* **`|r|`** determines the magnitude of the transfer
-
-The actual funding rate can change each hour. Do **not** extrapolate one historical hour across an entire holding period.
+The actual funding rate can change **each hour**. Do not extrapolate one historical hour across an entire holding period.
 
 ***
 
@@ -48,4 +40,4 @@ The funding rate can combine external market inputs with YesFi's internal positi
 
 * If long and short exposure is effectively balanced, funding for that hour can be zero or near zero.
 * Funding rates are dynamic.
-* Funding can move value into or out of your position margin every hour while the position stays open.
+* Funding can move value into or out of your position margin **every hour** while the position stays open.
