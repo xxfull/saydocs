@@ -12,8 +12,59 @@ metaLinks:
 # Tech Log
 
 {% updates format="full" %}
-{% update date="2026-11-26" %}
+{% update date="2026-12-21" %}
+## 1.1.6.2
+
+* The Vault now opens on your equity and positions. Deposits that are pending confirmation or not yet accruing interest are included in equity. The Vault agreement must be accepted before the first deposit.
+* Vault deposits can be made without a lock, or with a selected lock period.
+* Vault redemption: Unlocked positions can be redeemed at any time, with funds returned to the account immediately. Arrival timing is shown in calendar days.
+* Withdrawals: The amount can be entered only after the asset, network, and destination address are selected. A platform address is processed as an internal transfer.
+* Deposits: A deposit address is issued only for the selected network.
+* Perpetual trading: When an underlying undergoes a stock split or reverse split, the related contracts are paused, order entry is unavailable, and the pause and expected resume times are displayed.
+* Perpetual positions: The position view includes the information required to adjust margin. During a trading pause, the reason is shown, and closing or adjusting margin is temporarily unavailable.
+* Candle Streak and Peak Performance each provide a separate simulation mode, so rules can be reviewed with simulated funds before switching to live trading.
+* 0DTE options: Strikes are listed from high to low, with calls above puts. The page opens on contracts within about 1% of the current price.
+* Options lists: 0DTE, Regular, and Flash Options share the same list actions and bottom spacing, so content remains clear of the bottom bar on mobile. Options history supports pagination.
+* Markets: The 24-hour high, low, and volume are calculated from 5-minute candles and remain unchanged when the chart interval is switched.
+* iPhone Duo: The inner and outer screens use their respective side navigation. Standard phones retain the original main navigation layout.
+{% endupdate %}
+
+{% update date="2026-12-14" %}
+## 1.1.6.1
+
+* Before you deposit to the Vault, estimated earnings are shown using the daily settlement rule, so you can compare them with the lock period.
+* Vault positions show whether a position is locked, when it next unlocks, and boost interest already paid. Unlocked positions are marked as redeemable at any time. Amounts and earnings are shown to two decimal places, with the remainder rounded down to match what you actually receive.
+* A Vault boost coupon expires if you redeem early during the lock period, and this is stated before you confirm. If the annualized rate is negative, earnings are shown as they are. A very small balance can still be redeemed in full.
+* Y Rewards can be viewed for the current sub-account, and rewards earned by that sub-account are counted separately.
+* On the deposit page, entering an amount shows the fee, conversion rate, estimated amount received, and estimated arrival time. TRON deposits are quoted from the amount you enter. The fees shown match what is actually charged.
+* On the Assets page, a deposit still on the way is marked as arriving, so you can see it is being processed before it is fully credited.
+* Deposit and withdrawal details show how far each transaction has progressed. Withdrawal status updates automatically, and the notification confirms when it has arrived, without refreshing the list.
+* Fund history stays in place when the list refreshes in the background.
+* Perpetual orders can be placed by contract quantity or by the cost amount you want to use, for both market and limit orders. For a limit order placed by amount, the filled quantity is set from the execution price within your budget. Take-profit and stop-loss cover the full fill.
+* In Peak Performance, a multi-selection can be cleared in one tap. Candle Streak accepts up to 30 orders at a time.
+* Sign-in and security: You are reminded to add a recovery email if you do not have one, so you can reset your password later. Profiles no longer ask for a nickname or birthday. When binding Google Authenticator, you can copy the key instead of typing it character by character.
+* On a short phone screen, when the keyboard opens, the input in deposit, withdrawal, and Vault dialogs stays visible and is not covered or closed by the keyboard.
+{% endupdate %}
+
+{% update date="2026-12-08" %}
 ## 1.1.6
+
+* Peak Performance: You can select several outcomes and place them together, instead of confirming each one separately. The English order button now says Confirm.
+* Prediction order list: When there are many choices on the right, you can drag and flick through them instead of using only the arrows. The Candle Streak price follows the latest candle close.
+* Deposits and on-chain withdrawals: Choose the asset first, then the network. Assets and networks show icons, and a default network is not shown as selected until you confirm it. Your last asset and network are remembered for the next time.
+* Deposits: USDT is available on TRON. After you choose TRON and USDT, you can get a deposit address for that network and see the arrival details.
+* Vault: A new contract vault lets you deposit assets, choose whether to lock them, and redeem when the term ends or the rules allow. The same page shows your positions, holder rankings, where funds are allocated, the earnings chart, and each activity record.
+* Vault boost coupons: If you have an available coupon, you can apply one when depositing. The extra earnings from that coupon are shown so you can compare them with a deposit without a coupon.
+* Vault redemption: Before you submit, a preview shows the estimated amount you will receive and any reward given up for an early redemption. You can change the amount or cancel before confirming.
+* Block explorer: Vault deposits, redemptions, and boost payouts can be looked up by address. On the Vault page you can copy the contract address or open the matching record.
+* Sign-in: New accounts need a password. If this device already has a passkey, you can sign in with fingerprint or face recognition directly, without opening More options. If you cancel or verification fails, the reason is shown.
+* Mobile browsers: X sign-in stays in the current page and returns to the sign-in flow when authorization finishes, without switching between browsers.
+* Regular Options positions: The position list opens and pages faster, including when you change the expiry or return to the page.
+* Add to Home Screen: Each launch from the home screen checks for a new version. Opening MetaMask on iOS is smoother and no longer stays on a spinner. The page height stays stable, so content at the bottom is not cut off.
+{% endupdate %}
+
+{% update date="2026-11-26" %}
+## 1.1.5.2
 
 * Added **Peak Performance** to Prediction Markets. You can view current-round payouts and your own orders. Positions highlight outcomes that are still possible.
 * Peak Performance and Candle Streak odds now use historical occurrence frequencies, with payouts up to 600x. In Candle Streak, a candle is flat when its opening and closing prices match to two decimal places
